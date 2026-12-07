@@ -253,6 +253,58 @@ button.detener::before{content:"■";margin-right:6px}
 .gn-detectado .tags{font:500 11px var(--font-mono)}
 .chips .ir-instrumento{border-style:solid;border-color:var(--c)}
 .chips .ir-instrumento::after{content:" ↗";color:var(--muted)}
+.resumen-decadas{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.resumen-decadas>div{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.resumen-decadas b{display:block;font:900 30px/1 var(--font-ui);font-stretch:75%;color:var(--accent)}
+.resumen-decadas span{font-size:13px;color:var(--muted)}
+.linea-decadas{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 10px;scroll-snap-type:x proximity}
+.tarjeta-decada{flex:0 0 190px;scroll-snap-align:start;background:var(--surface2);border-top:4px solid var(--accent);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.tarjeta-decada .dec{font:900 34px/1 var(--font-ui);font-stretch:75%}
+.tarjeta-decada .dec small{font-size:18px;color:var(--muted)}
+.tarjeta-decada .palabras{display:flex;flex-wrap:wrap;gap:4px}
+.tarjeta-decada .palabras span{font:600 13px var(--font-ui);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.tarjeta-decada .meta{font:600 11px var(--font-mono);color:var(--muted)}
+.tarjeta-decada .ej{font-size:12px;color:var(--muted);font-style:italic}
+.chips-sug{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip-sug{background:transparent;color:var(--ink);border:1px dashed var(--line);border-radius:999px;padding:2px 10px;font:600 12px var(--font-ui)}
+.mas-analisis{margin:6px 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:4px 14px}
+.mas-analisis>summary{cursor:pointer;padding:10px 0;font:700 15px var(--font-ui)}
+.formulario details.mano summary{cursor:pointer;font:600 13px var(--font-ui);color:var(--muted)}
+.veredicto-amor{margin:4px 0 10px;font:700 17px var(--font-ui)}
+.barra-amor{display:flex;height:28px;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.barra-amor span{display:flex;align-items:center;justify-content:center;font:700 12px var(--font-mono);color:#fff;min-width:34px}
+.barra-amor .presente,.leyenda-amor i.presente{background:var(--accent)}
+.barra-amor .pasado,.leyenda-amor i.pasado{background:#856D4C}
+.barra-amor .negado,.leyenda-amor i.negado{background:var(--accent2)}
+.veredicto-contexto{margin:4px 0 12px;font-size:17px}
+.filas-contexto{display:flex;flex-direction:column;gap:10px}
+.fc-cab{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;font-size:14px;margin-bottom:4px}
+.fc-cab span{color:var(--muted)}
+.fc-cab span b{color:var(--ink)}
+.ej-contexto{margin:4px 0 0;font-size:13px;color:var(--muted);font-style:italic}
+.filas-contexto .barra-amor{height:22px}
+.leyenda-amor{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 8px;font-size:12px;color:var(--muted)}
+.leyenda-amor i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.ejemplos-amor p{margin:2px 0;font-size:14px}
+.rotulo{display:flex;align-items:center;gap:2px}
+.sub-linea{font-weight:400;color:var(--muted);margin-left:4px}
+.ayuda-burbuja{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;padding:0;margin-left:6px;border-radius:50%;border:1px solid var(--accent2);background:transparent;color:var(--accent2);font:800 12px var(--font-ui);vertical-align:1px;cursor:pointer}
+.ayuda-burbuja[aria-expanded="true"]{background:var(--accent2);color:#fff}
+.burbuja{display:block;position:relative;margin:6px 0 4px;background:var(--surface);border:1px solid var(--accent2);border-radius:10px;padding:10px 12px;font:400 13px/1.5 var(--font-ui);color:var(--ink);text-transform:none;letter-spacing:0}
+.burbuja::before{content:"";position:absolute;top:-7px;left:18px;width:12px;height:12px;background:var(--surface);border-left:1px solid var(--accent2);border-top:1px solid var(--accent2);transform:rotate(45deg)}
+.burbuja p{margin:0 0 6px}.burbuja p:last-child{margin:0}
+.fuentes-ficha>summary{cursor:pointer;list-style:none}
+.fuentes-ficha>summary::-webkit-details-marker{display:none}
+.fuentes-ficha>summary h4::before{content:"▸ ";color:var(--muted)}
+.fuentes-ficha[open]>summary h4::before{content:"▾ "}
+.fuentes-ficha:not([open]){gap:0}
+.ficha-instrumento.compacta{gap:12px}
+.ficha-instrumento.compacta .gn-resumen{font-size:18px}
+.enlace-suave{font-size:13px;color:var(--accent2);align-self:center}
+.plegables{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.plegables details{border-bottom:1px solid var(--line)}
+.plegables summary{cursor:pointer;padding:9px 2px;font:600 14px var(--font-ui)}
+.plegables details p{margin:0 0 8px;font-size:14px;line-height:1.5}
 .fuentes-ficha{margin-top:6px;border-top:1px dashed var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px;font-size:14px}
 .fuentes-ficha .fuentes-cab{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px}
 .fuentes-ficha h4{margin:0;font:700 11px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
@@ -268,6 +320,23 @@ button.detener::before{content:"■";margin-right:6px}
 .cita-wiki p{margin:0 0 6px}
 .cita-wiki .lugares{font:600 11px var(--font-mono);color:var(--muted)}
 #r-ritmos .fuentes-ficha{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin-top:10px}
+.aviso-red{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);padding:10px max(4vw,14px);font-size:14px;line-height:1.45}
+.aviso-red[hidden]{display:none!important}
+.aviso-red p{margin:0;max-width:110ch}
+.aviso-red button{background:transparent;color:var(--bg);border-color:var(--bg)}
+.lista-generos{flex-direction:row!important;flex-wrap:wrap;gap:5px!important;max-height:none!important;overflow:visible!important}
+.lista-generos .grupo-ritmos{flex:0 0 100%}
+.lista-generos button{padding:4px 10px!important;font-size:13px;border-radius:999px;font-weight:600!important}
+.ficha-genero.compacta{gap:12px}
+.ficha-genero.compacta .gn-resumen{font-size:18px}
+.datos-clave{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:640px){.datos-clave{grid-template-columns:1fr}}
+.datos-clave>div{background:var(--surface2);border-radius:8px;padding:10px 12px}
+.datos-clave p{margin:0;font-size:14px;font-weight:600;line-height:1.5}
+.vistas-gn{display:flex;gap:0;margin-bottom:10px;border:1px solid var(--line);border-radius:999px;width:max-content;max-width:100%;overflow:hidden}
+.vistas-gn button{border:0!important;border-radius:0!important}
+.sel-mapa{display:inline-flex;align-items:center;gap:6px;font:600 12px var(--font-ui);color:var(--tenue);margin:0}
+.sel-mapa select{background:var(--fondo);color:var(--tinta);border:1px solid var(--linea);border-radius:999px;padding:4px 10px;font:600 12px var(--font-ui);width:auto}
 .lista-ritmos{display:flex;flex-direction:column;gap:4px;max-height:520px;overflow:auto;padding-right:4px}
 .lista-ritmos .grupo-ritmos{font:700 11px var(--font-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:8px 0 2px}
 .lista-ritmos button{display:flex;gap:8px;align-items:center;justify-content:flex-start;background:transparent;color:var(--ink);border:1px solid var(--line);text-align:left;padding:6px 10px;font-weight:600}
@@ -393,6 +462,13 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink)}
 </style>
 </head>
 <body>
+<div id="aviso-red" class="aviso-red" hidden role="status">
+  <p><b>Estás viendo Surcos dentro de claude.ai.</b> Aquí la página no puede conectarse a otros sitios. Por eso no funcionan Canción, Álbum, Clase, Discografía y Corpus (usan MusicBrainz, LRCLIB y Wikipedia), ni el botón «Contrastar con Wikipedia», la silueta de los continentes en el mapa o los modos de IA con clave. Ritmos, Géneros, el mapa de viajes, los recorridos e Instrumentos funcionan completos. Para usar todo, descarga el archivo y ábrelo en tu navegador o súbelo a un hosting.</p>
+  <button type="button" class="sec peq" onclick="this.parentElement.hidden=true">Entendido</button>
+</div>
+<script>
+document.addEventListener("securitypolicyviolation", e => { if (/connect-src|default-src/.test(e.effectiveDirective || e.violatedDirective || "")) { const a = document.getElementById("aviso-red"); if (a && !a.dataset.visto) { a.hidden = false; a.dataset.visto = "1"; } } });
+</script>
 <div class="envoltura">
   <header class="cabecera">
     <div class="marca">
@@ -419,7 +495,7 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink)}
       <div class="textos">
         <h1>Sur<em>cos</em></h1>
         <p class="lema">Lo que está grabado en cada canción</p>
-        <p>Un tocadiscos para estudiar la música por dentro y por fuera. En el <b>Lado A</b> analizas canciones, álbumes y temas de clase a partir de sus letras, y hasta escribes parodias que respetan la métrica. En el <b>Lado B</b> recorres discografías y corpus, escuchas la geometría de los ritmos, viajas por el origen de los géneros y conoces los instrumentos que los hacen sonar.</p>
+        <p>Un tocadiscos para estudiar la música por dentro y por fuera. En el <b>Lado A</b> lees las letras: una canción, un álbum, la discografía de un artista, un corpus o las canciones de un país década a década. En el <b>Lado B</b> escuchas el sonido: la geometría de los ritmos, el origen y los viajes de los géneros, y los instrumentos. El <b>bonus track</b> es para crear: arma una clase o escribe una parodia.</p>
         <p class="fuentes-cab">Datos de MusicBrainz, LRCLIB, Wikipedia y Wiktionary. Si conectas una IA, también arma fichas para tu clase.</p>
       </div>
     </div>
@@ -479,24 +555,27 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink)}
   </dialog>
 
   <nav class="modos" role="tablist" aria-label="Modos">
-    <div class="lado-grupo"><span class="lado-titulo">Lado A</span>
-      <button role="tab" data-modo="clase" aria-selected="true"><i class="mini-disco"></i><span class="lado">A1</span>Clase</button>
-      <button role="tab" data-modo="cancion" aria-selected="false"><i class="mini-disco"></i><span class="lado">A2</span>Canción</button>
-      <button role="tab" data-modo="album" aria-selected="false"><i class="mini-disco"></i><span class="lado">A3</span>Álbum</button>
-      <button role="tab" data-modo="parodia" aria-selected="false"><i class="mini-disco"></i><span class="lado">A4</span>Parodia</button>
+    <div class="lado-grupo"><span class="lado-titulo">Lado A · Letras</span>
+      <button role="tab" data-modo="cancion" aria-selected="true"><i class="mini-disco"></i><span class="lado">A1</span>Canción</button>
+      <button role="tab" data-modo="album" aria-selected="false"><i class="mini-disco"></i><span class="lado">A2</span>Álbum</button>
+      <button role="tab" data-modo="discografia" aria-selected="false"><i class="mini-disco"></i><span class="lado">A3</span>Discografía</button>
+      <button role="tab" data-modo="corpus" aria-selected="false"><i class="mini-disco"></i><span class="lado">A4</span>Corpus</button>
+      <button role="tab" data-modo="decadas" aria-selected="false"><i class="mini-disco"></i><span class="lado">A5</span>Décadas</button>
     </div>
-    <div class="lado-grupo"><span class="lado-titulo">Lado B</span>
-      <button role="tab" data-modo="discografia" aria-selected="false"><i class="mini-disco"></i><span class="lado">B1</span>Discografía</button>
-      <button role="tab" data-modo="corpus" aria-selected="false"><i class="mini-disco"></i><span class="lado">B2</span>Corpus</button>
-      <button role="tab" data-modo="ritmos" aria-selected="false"><i class="mini-disco"></i><span class="lado">B3</span>Ritmos</button>
-      <button role="tab" data-modo="generos" aria-selected="false"><i class="mini-disco"></i><span class="lado">B4</span>Géneros</button>
-      <button role="tab" data-modo="instrumentos" aria-selected="false"><i class="mini-disco"></i><span class="lado">B5</span>Instrumentos</button>
+    <div class="lado-grupo"><span class="lado-titulo">Lado B · Sonido</span>
+      <button role="tab" data-modo="ritmos" aria-selected="false"><i class="mini-disco"></i><span class="lado">B1</span>Ritmos</button>
+      <button role="tab" data-modo="generos" aria-selected="false"><i class="mini-disco"></i><span class="lado">B2</span>Géneros</button>
+      <button role="tab" data-modo="instrumentos" aria-selected="false"><i class="mini-disco"></i><span class="lado">B3</span>Instrumentos</button>
+    </div>
+    <div class="lado-grupo"><span class="lado-titulo">Bonus track</span>
+      <button role="tab" data-modo="clase" aria-selected="false"><i class="mini-disco"></i><span class="lado">★</span>Clase</button>
+      <button role="tab" data-modo="parodia" aria-selected="false"><i class="mini-disco"></i><span class="lado">★</span>Parodia</button>
     </div>
   </nav>
 
   <section class="panel">
     <!-- CLASE -->
-    <div class="rejilla" data-panel="clase">
+    <div class="rejilla" data-panel="clase" hidden>
       <form class="formulario" id="f-clase">
         <h2>Una canción para abrir tu clase</h2>
         <p class="ayuda">La IA propone canciones sobre tu tema. La página comprueba que existan, lee sus letras y las ordena según cuánto tratan el tema. Después arma una ficha imprimible.</p>
@@ -516,14 +595,18 @@ footer summary{cursor:pointer;font-weight:700;color:var(--ink)}
     </div>
 
     <!-- CANCION -->
-    <div class="rejilla" data-panel="cancion" hidden>
+    <div class="rejilla" data-panel="cancion">
       <form class="formulario" id="f-cancion">
         <h2>Una canción</h2>
         <p class="ayuda">Letra, recorrido por estrofas y contexto de Wikipedia. Con IA: lectura, historia detrás, una escena, un poema y la ficha para clase.</p>
         <label>Artista o banda<input id="s-artista" value="Men at Work" required></label>
         <label>Canción <span class="sub">no hace falta el título exacto</span><input id="s-cancion" value="Who Can It Be Now?" required></label>
-        <label>Tema de clase <span class="sub">opcional: orienta las preguntas de la ficha</span><input id="s-tema"></label>
-        <label>Nivel<select id="s-nivel"><option>primaria</option><option selected>secundaria</option><option>universidad</option><option>público general</option></select></label>
+        <label for="s-tema"><span class="rotulo">Tema de clase <span class="sub-linea">(opcional)</span><button type="button" class="ayuda-burbuja" aria-expanded="false" aria-controls="ay-tema" aria-label="¿Cómo funciona el tema de clase?">?</button></span>
+          <span class="burbuja" id="ay-tema" role="note" hidden><p><b>¿Para qué sirve?</b> Para usar la canción como puerta de entrada a un tema, por ejemplo «migración» o «la ciudad».</p><p><b>¿Cambia el significado?</b> No. Al crear la ficha con IA, la canción se analiza primero <i>sin</i> conocer el tema: de qué trata, quién habla, su historia. Después, en un segundo paso aparte, el tema solo orienta la parte para el aula: por qué sirve, cómo usarla, las preguntas y la actividad.</p><p><b>¿Y si no encaja?</b> La ficha lo dice: marca si el encaje es bueno, parcial o forzado.</p><p>Si lo dejas vacío, la ficha propone qué temas permite abrir la canción. En el modo «sin API · copiar y pegar», con tema tendrás que copiar y pegar dos veces: una por cada paso.</p></span>
+          <input id="s-tema"></label>
+        <label for="s-nivel"><span class="rotulo">Nivel<button type="button" class="ayuda-burbuja" aria-expanded="false" aria-controls="ay-nivel" aria-label="¿Cómo funciona el nivel?">?</button></span>
+          <span class="burbuja" id="ay-nivel" role="note" hidden>Adapta el lenguaje de la ficha, las preguntas y la actividad al público elegido, y avisa si la canción tiene lenguaje o temas sensibles para esa edad. No cambia el análisis de la letra.</span>
+          <select id="s-nivel"><option>primaria</option><option selected>secundaria</option><option>universidad</option><option>público general</option></select></label>
         <div class="fila"><button type="submit">Analizar</button><button type="button" class="sec detener" hidden>Detener</button></div>
       </form>
       <div class="resultados" id="r-cancion"><div class="vacio">Escribe un artista y una canción. Ejemplo: <b>Men at Work — Who Can It Be Now?</b>, cuya historia detrás está documentada en Wikipedia.</div></div>
@@ -611,11 +694,10 @@ control internacional: Soda Stereo, Shakira</textarea></label>
     <div class="rejilla" data-panel="generos" hidden>
       <div class="formulario">
         <h2>Raíces de los géneros</h2>
-        <p class="ayuda">Elige un género para ver de dónde viene, con qué instrumentos suena, quiénes lo empezaron y quiénes lo hicieron grande. En la línea de tiempo cada punto es un género: tócalo para abrir su ficha.</p>
+        <p class="ayuda">Elige un género para ver de dónde viene, quién lo empezó y cómo suena.</p>
         <label>Buscar <input type="search" id="gn-buscar" placeholder="Género, artista o instrumento" autocomplete="off"></label>
-        <div class="gn-regiones" id="gn-regiones" role="group" aria-label="Filtrar por región"></div>
+        <div class="gn-regiones" id="gn-regiones" role="group" aria-label="Filtrar por región" hidden></div>
         <div class="lista-ritmos lista-generos" id="lista-generos" role="group" aria-label="Géneros"></div>
-        <p class="ayuda">Las fichas las redactó Claude (IA) como resúmenes para la clase. Al final de cada una verás qué datos se contrastaron con fuentes y un botón para compararla con Wikipedia. Los orígenes de un género casi nunca tienen un solo dueño ni una sola fecha: verifica antes de citar.</p>
       </div>
       <div class="resultados" id="r-generos"></div>
     </div>
@@ -623,18 +705,31 @@ control internacional: Soda Stereo, Shakira</textarea></label>
     <div class="rejilla" data-panel="instrumentos" hidden>
       <div class="formulario">
         <h2>Instrumentos</h2>
-        <p class="ayuda">De dónde viene cada instrumento, cómo se toca, cómo suena y en qué géneros aparece. Están ordenados por familia, según cómo producen el sonido.</p>
+        <p class="ayuda">Elige un instrumento para escucharlo y ver en qué géneros suena.</p>
         <label>Buscar <input type="search" id="in-buscar" placeholder="Instrumento, lugar o género" autocomplete="off"></label>
-        <div class="gn-regiones" id="in-familias" role="group" aria-label="Filtrar por familia"></div>
+        <div class="gn-regiones" id="in-familias" role="group" aria-label="Filtrar por familia" hidden></div>
         <div class="lista-ritmos lista-generos" id="lista-instrumentos" role="group" aria-label="Instrumentos"></div>
-        <p class="ayuda">Igual que en Géneros, son resúmenes para la clase: varios orígenes se cuentan de distintas formas. Verifica antes de citar.</p>
-      </div>
+              </div>
       <div class="resultados" id="r-instrumentos"></div>
+    </div>
+    <!-- DÉCADAS -->
+    <div class="rejilla" data-panel="decadas" hidden>
+      <form class="formulario" id="f-decadas">
+        <h2>Las letras de un país en el tiempo</h2>
+        <p class="ayuda">Elige un país y unos años. La página busca canciones de ese país en Wikidata, trae sus letras y compara de qué hablan en cada década.</p>
+        <label>País<select id="d-pais"></select></label>
+        <div class="fila"><label style="flex:1">Desde<select id="d-desde"></select></label><label style="flex:1">Hasta<select id="d-hasta"></select></label></div>
+        <label>Canciones por década<select id="d-n"><option>10</option><option selected>20</option><option>30</option></select></label>
+        <details class="mano"><summary>Añadir canciones a mano</summary><p class="ayuda">Una por línea: <span class="mono">año; artista; canción</span>. Sirve para completar décadas con pocas canciones.</p><textarea id="d-extra" placeholder="1950; Chabuca Granda; La flor de la canela"></textarea></details>
+        <div class="fila"><button type="submit">Ver la evolución</button><button type="button" class="sec detener" hidden>Detener</button></div>
+        <p class="ayuda">Tarda de 1 a 3 minutos, porque busca la letra de cada canción.</p>
+      </form>
+      <div class="resultados" id="r-decadas"><div class="vacio">Elige un país y presiona <b>Ver la evolución</b> para ver cómo cambiaron las palabras y los temas de sus canciones, década por década.</div></div>
     </div>
   </section>
 
   <footer class="pie-pagina">
-    <p class="fin-lado">Fin del lado B</p>
+    <p class="fin-lado">Fin del disco</p>
     <details>
       <summary>Fuentes y términos de uso</summary>
       <div class="desplazable"><table>
@@ -773,22 +868,93 @@ function idiomaDe(texto) {
   return c.es + c.en < 5 ? "?" : (c.es >= c.en ? "es" : "en");
 }
 const CAMPOS = {
-  es: {"amor / deseo": ["amor","amar","amarte","enamor","beso","besa","besar","corazon","quiero","quieres","querer","deseo","piel","abraz","caric","pasion"],
-       "pérdida / dolor": ["dolor","llor","lagrim","perd","adios","olvid","triste","herid","vacio","extrañ","sufr","soledad","roto","rota"],
+  es: {"amor / deseo": ["amor","amar","amarte","enamor","beso","besa","besar","corazon","quiero","quieres","quiere$","querer","deseo","piel","abraz","caric","pasion"],
+       "pérdida / desamor": ["dolor","llor","lagrim","perd","adios","olvid","triste","herid","vacio","extrañ","sufr","soledad","roto","rota"],
        "noche / ciudad": ["noche","fiesta","bail","ciudad","luces","calle","club","bar$","bares"],
        "tiempo / muerte": ["tiempo","muert","morir","muer","final","eterno","eternid","ayer","mañana","año","reloj"],
        "sociedad / poder": ["gobiern","poder","guerra","pueblo","libert","justici","sistema","dinero","pais","patria","lucha","tv$","television"]},
   en: {"amor / deseo": ["love","lover","kiss","heart","desire","touch","baby","darling","lips"],
-       "pérdida / dolor": ["cry","cried","tears$","tear$","lost","lose","losing","goodbye","pain","hurt","alone","lonely","miss$","missing","broken","sad$","sorrow","bleed"],
+       "pérdida / desamor": ["cry","cried","tears$","tear$","lost","lose","losing","goodbye","pain","hurt","alone","lonely","miss$","missing","broken","sad$","sorrow","bleed"],
        "noche / ciudad": ["night","tonight","party","danc","drink","club","city","lights","street","town"],
        "tiempo / muerte": ["time$","times$","death","dead","die$","died","dying","end$","forever","grave","yesterday","tomorrow","years","clock"],
        "sociedad / poder": ["war$","wars$","power","freedom","free$","system","money","nation","government","fight","people","revolution","law$","police"]}
 };
 const coincide = (t, r) => r.endsWith("$") ? t === r.slice(0, -1) : t.startsWith(r);
-function perfilCampos(texto) {
-  const t = tokens(texto).norm, n = Math.max(t.length, 1), out = {};
-  for (const [campo, rr] of Object.entries(CAMPOS[IDIOMA])) out[campo] = +(1000 * t.filter(w => rr.some(r => coincide(w, r))).length / n).toFixed(1);
+/* Lectura en contexto: una palabra de amor en un verso con negación o pérdida («ya no me quieres», «sin tu amor») cuenta como desamor */
+const NEGACION = {es: ["no$","nunca","jamas","ni$","sin$","tampoco"], en: ["no$","not$","dont","never","nothing","without","cant","wont","aint","nobody","didnt","doesnt","isnt","wasnt","anymore"]};
+const PERDIDA_EXTRA = {es: ["dej","fuiste","te fuiste","acab","termin","menti","mient","engañ","traici","odi","cruel","ingrat","desprec","ausen","lejos","adios","perdi","olvid","alej","marchast","partist","quit","rob","arrebat","destru","rompi"], en: ["gone","left$","leave","leaving","over$","lie$","lies","lied","liar","cheat","hate","apart","ended","forget","forgot","walked","away$","took","stole","stolen","broke"]};
+const CORTES = {es: new Set(["pero","que","aunque","y","porque","cuando","mientras"]), en: new Set(["but","that","though","and","because","when","while"])};
+const PASADO = {es: ["fuiste","eras$","era$","fue$","fuimos","amaba","queria","quise","tenia","tuve","habia","recuerd","ayer","antes$","aquel","aquella"], en: ["was$","were$","used$","remember","yesterday","once$","back$"]};
+/* Lectura en contexto, para todos los temas: cada palabra de un campo se lee junto a su verso.
+   «negado»: una negación la precede de cerca (3 palabras) o el verso habla de pérdida; «pasado»: el verso está en pasado; si no, «presente». */
+const LECTURAS = {
+  "amor / deseo": {presente: ["amor", "El amor aparece presente: correspondido o deseado."], pasado: ["nostalgia", "El amor aparece en pasado: es un recuerdo."], negado: ["desamor", "El amor aparece negado o perdido («ya no me quieres», «sin tu amor»)."]},
+  "pérdida / desamor": {presente: ["dolor", "La pérdida se vive en presente."], pasado: ["recuerdo", "El dolor se cuenta como algo que ya pasó."], negado: ["superación", "El dolor aparece negado («ya no lloro», «no me duele»)."]},
+  "noche / ciudad": {presente: ["fiesta", "La noche y la calle son celebración o escenario."], pasado: ["nostalgia", "Las noches y la ciudad se recuerdan."], negado: ["soledad", "La fiesta o la ciudad aparecen negadas o perdidas («no hay fiesta», «ya no salgo»)."]},
+  "tiempo / muerte": {presente: ["tiempo", "El paso del tiempo o la muerte están presentes."], pasado: ["memoria", "El tiempo se mira hacia atrás."], negado: ["eternidad", "Se niega el final o el paso del tiempo («nunca morirá», «no pasa el tiempo»)."]},
+  "sociedad / poder": {presente: ["lucha", "Libertad, pueblo o justicia aparecen como algo que se reclama o se celebra."], pasado: ["memoria", "Se recuerda una lucha o un poder del pasado."], negado: ["injusticia", "Se denuncia su falta («sin libertad», «no hay justicia»)."]}
+};
+const TONOS = {presente: "presente", pasado: "en pasado", negado: "negado o perdido"};
+function clasesCampo(t, campo) {
+  const campos = CAMPOS[IDIOMA], rr = campos[campo], esNeg = w => NEGACION[IDIOMA].some(r => coincide(w, r));
+  const perd = campo !== "pérdida / desamor" && t.some(w => [...campos["pérdida / desamor"], ...PERDIDA_EXTRA[IDIOMA]].some(r => coincide(w, r)));
+  const pas = t.some(w => PASADO[IDIOMA].some(r => coincide(w, r)));
+  const out = [];
+  /* negación: hasta 5 palabras antes, sin cruzar «pero», «que», «y»… */
+  const negada = i => { for (let k = i - 1; k >= Math.max(0, i - 5); k--) { if (CORTES[IDIOMA].has(t[k])) return false; if (esNeg(t[k])) return true; } return false; };
+  t.forEach((w, i) => { if (!rr.some(r => coincide(w, r))) return; out.push(perd || negada(i) ? "negado" : pas ? "pasado" : "presente"); });
   return out;
+}
+/* el conteo por tema ya usa el contexto: el amor negado o perdido cuenta como desamor */
+function perfilCampos(texto) {
+  const out = {}, campos = CAMPOS[IDIOMA]; let n = 0;
+  for (const c of Object.keys(campos)) out[c] = 0;
+  String(texto || "").split("\n").forEach(l => {
+    const t = tokens(l).norm; n += t.length; if (!t.length) return;
+    for (const c of Object.keys(campos)) clasesCampo(t, c).forEach(k => { if (c === "amor / deseo" && k === "negado") out["pérdida / desamor"]++; else out[c]++; });
+  });
+  for (const c of Object.keys(out)) out[c] = +(1000 * out[c] / Math.max(n, 1)).toFixed(1);
+  return out;
+}
+function tonosCampos(texto) {
+  const res = {};
+  for (const c of Object.keys(CAMPOS[IDIOMA])) res[c] = {presente: 0, pasado: 0, negado: 0, total: 0, ejemplos: {presente: [], pasado: [], negado: []}};
+  limpiarLetra(texto).split("\n").forEach(l => {
+    const t = tokens(l).norm; if (!t.length) return;
+    for (const c of Object.keys(res)) {
+      const ks = clasesCampo(t, c); if (!ks.length) continue;
+      ks.forEach(k => { res[c][k]++; res[c].total++; });
+      const dom = ks.includes("negado") ? "negado" : ks.includes("pasado") ? "pasado" : "presente";
+      if (res[c].ejemplos[dom].length < 1) res[c].ejemplos[dom].push(l.split(/\s+/).slice(0, 8).join(" ") + (l.split(/\s+/).length > 8 ? "…" : ""));
+    }
+  });
+  return res;
+}
+const tonoDominante = x => ["negado", "pasado", "presente"].reduce((a, k) => x[k] > x[a] ? k : a, "presente");
+function lecturaEnContexto(letra) {
+  const tonos = tonosCampos(letra);
+  const filas = Object.entries(tonos).filter(([, x]) => x.total >= 2).sort((a, b) => b[1].total - a[1].total).map(([c, x]) => { const t = tonoDominante(x); return {campo: c, ...x, tono: t, palabra: LECTURAS[c][t][0], frase: LECTURAS[c][t][1]}; });
+  const top = filas[0];
+  return {filas, top};
+}
+function palabraPorCampo(letra) {
+  if (!letra) return "";
+  const antes = IDIOMA; IDIOMA = idiomaDe(letra) === "en" ? "en" : "es";
+  const {top} = lecturaEnContexto(letra); IDIOMA = antes;
+  return top ? top.palabra : "";
+}
+function bloqueContexto(cont, letra) {
+  const {filas, top} = lecturaEnContexto(letra); if (!top) return;
+  const b = bloque(cont, "Lectura en contexto: de qué habla de verdad", "Contar palabras no basta: «te quiero» y «ya no te quiero», o «libertad» y «sin libertad», tienen las mismas palabras. Aquí cada palabra de un tema se lee junto a su verso: si una negación la precede o el verso habla de pérdida, cuenta como negada; si el verso está en pasado, como recuerdo.");
+  const pct = (x, k) => Math.round(100 * x[k] / x.total);
+  b.insertAdjacentHTML("beforeend", `<p class="veredicto-contexto">Leído en contexto, el tema que más pesa es <b>${esc(top.palabra)}</b>. ${esc(top.frase)}</p>
+    <div class="filas-contexto">${filas.map(x => `<div class="fila-contexto">
+      <div class="fc-cab"><b>${esc(x.campo)}</b><span>${x.total} menciones → <b>${esc(x.palabra)}</b></span></div>
+      <div class="barra-amor" role="img" aria-label="${["presente", "pasado", "negado"].map(k => `${pct(x, k)} % ${TONOS[k]}`).join(", ")}">${["presente", "pasado", "negado"].filter(k => x[k]).map(k => `<span class="${k}" style="flex:${x[k]}">${pct(x, k)} %</span>`).join("")}</div>
+      ${x.ejemplos[x.tono][0] ? `<p class="ej-contexto">${esc(TONOS[x.tono][0].toUpperCase() + TONOS[x.tono].slice(1))}: «${esc(x.ejemplos[x.tono][0])}»</p>` : ""}
+    </div>`).join("")}</div>
+    <div class="leyenda-amor"><span><i class="presente"></i>presente</span><span><i class="pasado"></i>en pasado</span><span><i class="negado"></i>negado o perdido</span></div>
+    <p class="nota">Es una regla sencilla (busca negaciones, palabras de pérdida y verbos en pasado en el mismo verso) y puede fallar con ironías, metáforas o negaciones lejanas. Con IA, la ficha da una lectura completa.</p>`);
 }
 const PRONOMBRES = {
   es: {"yo": ["yo","me","mi","mis","conmigo","mio","mia"], "tú": ["tu","te","ti","tus","contigo","tuyo","tuya","usted"], "nosotros": ["nosotros","nosotras","nos","nuestro","nuestra","nuestros","nuestras"]},
@@ -1174,6 +1340,10 @@ Recibes la LETRA con estrofas numeradas (E1, E2…), FUENTES numeradas (F1…) y
 - "advertencias": lenguaje explícito o temas sensibles para el nivel, o "ninguna".
 - "palabra": UN sustantivo común en español (singular, minúsculas, sin artículo) que nombre de qué habla la canción, como entrada de diccionario: amor, nostalgia, migración, duelo, libertad… No uses el título.
 No copies más de 8 palabras seguidas de la letra. No inventes datos biográficos fuera de "historia". Responde en español.`;
+const I_ADAPTAR = (tema, nivel) => `Eres docente. Recibes la LECTURA de una canción, ya hecha por otra persona sin conocer el tema de la clase. Tu tarea es solo preparar su uso en una clase sobre «${tema}» (nivel: ${nivel || "general"}).
+Reglas: NO cambies ni reinterpretes la lectura para que encaje; parte de lo que la canción realmente dice. Si la conexión con el tema es débil, dilo.
+Devuelve: "encaje" ("bueno", "parcial" o "forzado"); "por_que_sirve" (qué aspecto del tema abre la canción, y qué no); "como_usarla" (primeros 10 minutos, sin repartir la letra completa); "preguntas" (3 preguntas abiertas que vayan de la canción al tema); "actividad" (10 a 15 minutos, para el nivel). Responde en español.`;
+const F_ADAPTAR = `{"encaje":"bueno|parcial|forzado","por_que_sirve":"","como_usarla":"","preguntas":["","",""],"actividad":""}`;
 const F_FICHA = `{"palabra":"","de_que_trata":"","quien_habla":"","recorrido":[{"estrofas":"","que_pasa":""}],"sintesis":"","dijo_el_artista":[{"afirmacion":"","fuentes":["F1"]}],"historia":{"relato":"","quien_lo_cuenta":"","origen":"fuentes|memoria|no hay","fuentes":["F1"]},"escenas":[{"obra":"","tipo":"","anio":"","creador":"","escena":"","por_que_conecta":"","relacion":"suena|paralelo","fuentes":[]}],"poema":{"titulo":"","autor":"","anio":"","de_que_trata":"","por_que_conecta":"","dominio_publico":false},"por_que_sirve":"","como_usarla":"","preguntas":["","",""],"actividad":"","advertencias":""}`;
 
 /* =========================================================== interfaz común */
@@ -1181,7 +1351,7 @@ const graficos = new Map();
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const PALETA = () => [css("--accent"), css("--accent2"), "#7a8b2f", "#c98a1b", "#5b5fc7", "#8a6d5b", "#2f8f8a", "#b05a2a"];
 function grafico(lienzo, config) {
-  if (typeof Chart === "undefined") { lienzo.parentElement.innerHTML = `<p class="aviso">No se pudo cargar la librería de gráficos (necesita internet).</p>`; return; }
+  if (typeof Chart === "undefined") { if (lienzo.parentElement) lienzo.parentElement.innerHTML = `<p class="aviso">No se pudo cargar la librería de gráficos (necesita internet).</p>`; return; }
   graficos.get(lienzo)?.destroy();
   Chart.defaults.color = css("--muted"); Chart.defaults.borderColor = css("--line"); Chart.defaults.font.family = css("--font-ui");
   config.options = Object.assign({responsive: true, maintainAspectRatio: false, animation: false, plugins: {legend: {labels: {boxWidth: 12}}}}, config.options || {});
@@ -1246,7 +1416,14 @@ async function crearFicha(cont, {cancion, artista, anio = "", letra = "", tema =
   let d = null;
   if (hayIA() && letra) {
     p.poner("La IA está leyendo la canción y preparando la ficha (puede tardar un minuto)…", 0.4);
-    d = await ia(I_FICHA(tema, nivel), `CANCIÓN: ${cancion} — ${artista} ${anio ? "(" + anio + ")" : ""}\nALERTAS (sin IA): ${alertas || "ninguna"}\n\nLETRA:\n${letraNumerada(letra)}\n\nFUENTES:\n${fuentes.map(f => `[${f.id}] ${f.tipo} | ${f.quien} | ${f.titulo}\n${f.texto.slice(0, 2500)}`).join("\n\n") || "ninguna"}`, F_FICHA);
+    d = await ia(I_FICHA("", nivel), `CANCIÓN: ${cancion} — ${artista} ${anio ? "(" + anio + ")" : ""}\nALERTAS (sin IA): ${alertas || "ninguna"}\n\nLETRA:\n${letraNumerada(letra)}\n\nFUENTES:\n${fuentes.map(f => `[${f.id}] ${f.tipo} | ${f.quien} | ${f.titulo}\n${f.texto.slice(0, 2500)}`).join("\n\n") || "ninguna"}`, F_FICHA);
+  }
+  if (d && tema) {
+    p.poner(`Adaptando la parte para el aula al tema «${tema}» (sin tocar la lectura)…`, 0.65);
+    try {
+      const a = await ia(I_ADAPTAR(tema, nivel), `CANCIÓN: ${cancion} — ${artista}\nLECTURA YA HECHA (no la cambies):\n${JSON.stringify({de_que_trata: d.de_que_trata, quien_habla: d.quien_habla, recorrido: d.recorrido, sintesis: d.sintesis, historia: d.historia?.relato || ""})}`, F_ADAPTAR);
+      if (a) Object.assign(d, {encaje: a.encaje, por_que_sirve: a.por_que_sirve || d.por_que_sirve, como_usarla: a.como_usarla || d.como_usarla, preguntas: a.preguntas?.length ? a.preguntas : d.preguntas, actividad: a.actividad || d.actividad});
+    } catch (e) { if (e.message === "cancelado") throw e; }
   }
   let poema = null, obras = [];
   if (d) {
@@ -1271,7 +1448,7 @@ function htmlFicha({cancion, artista, anio, tema, nivel, relevancia, d, fuentes,
   const escuchar = "https://www.youtube.com/results?search_query=" + encodeURIComponent(artista + " " + cancion);
   let h = `<div class="encabezado"><div><h2>${esc(cancion)}</h2><div class="quien">${esc(artista)}${anio ? " · " + esc(anio) : ""} · <a href="${escuchar}" target="_blank" rel="noopener">buscar para escucharla</a></div></div>
     <div class="acciones"><button class="peq imprimir-ficha">Imprimir o guardar en PDF</button><button class="sec peq bajar-ficha">Descargar ficha</button></div></div>`;
-  if (tema) h += `<div class="tema" style="margin-top:12px"><b>Tema de la clase:</b> ${esc(tema)} · <b>Nivel:</b> ${esc(nivel)}${d?.por_que_sirve ? `<p style="margin:6px 0 0">${esc(d.por_que_sirve)}</p>` : ""}</div>`;
+  if (tema) h += `<div class="tema" style="margin-top:12px"><b>Tema de la clase:</b> ${esc(tema)} · <b>Nivel:</b> ${esc(nivel)}${d?.encaje ? ` · <span class="chip ${d.encaje === "bueno" ? "ok" : d.encaje === "parcial" ? "warn" : "bad"}">encaje ${esc(d.encaje)}</span>` : ""}${d?.por_que_sirve ? `<p style="margin:6px 0 0">${esc(d.por_que_sirve)}</p>` : ""}</div>`;
   if (relevancia) h += `<p class="ref" style="margin-top:6px">${esc(relevancia)}</p>`;
   if (def) h += `<h3>En una palabra</h3>${htmlDefinicion(def)}${d?.palabra ? "" : `<p class="ref">Palabra elegida sin IA, según el campo temático dominante de la letra.</p>`}`;
   if (!d) {
@@ -1324,14 +1501,7 @@ h2{font-size:28px;margin:0} h3{font:700 12px Arial,sans-serif;text-transform:upp
 }
 
 /* =========================================================== en una palabra (Wikcionario) */
-const PALABRA_CAMPO = {"amor / deseo": "amor", "pérdida / dolor": "pérdida", "noche / ciudad": "noche", "tiempo / muerte": "tiempo", "sociedad / poder": "poder"};
-function palabraPorCampo(letra) {
-  if (!letra) return "";
-  const antes = IDIOMA; IDIOMA = idiomaDe(letra) === "en" ? "en" : "es";
-  const camp = perfilCampos(limpiarLetra(letra)); IDIOMA = antes;
-  const dom = Object.entries(camp).sort((a, b) => b[1] - a[1])[0];
-  return dom && dom[1] ? PALABRA_CAMPO[dom[0]] || "" : "";
-}
+const PALABRA_CAMPO = {"amor / deseo": "amor", "pérdida / desamor": "desamor", "noche / ciudad": "noche", "tiempo / muerte": "tiempo", "sociedad / poder": "poder"};
 const ABREV = [[/^sustantivo (masculino y femenino|femenino y masculino|ambiguo)/i, "m. y f."], [/^sustantivo masculino/i, "m."], [/^sustantivo femenino/i, "f."], [/^sustantivo/i, "s."], [/^verbo transitivo/i, "tr."], [/^verbo intransitivo/i, "intr."], [/^verbo pronominal/i, "prnl."], [/^verbo/i, "v."], [/^adjetivo/i, "adj."], [/^adverbio/i, "adv."], [/^interjecci/i, "interj."], [/^locuci/i, "loc."]];
 const abrev = c => (ABREV.find(([r]) => r.test(c)) || [null, c ? c.toLowerCase() + "." : ""])[1];
 function textoLimpio(el) {
@@ -1537,6 +1707,7 @@ async function modoCancion() {
   if (letra) {
     const limpia = limpiarLetra(letra);
     b0.insertAdjacentHTML("beforeend", `<p class="nota" style="margin-top:8px"><b>Palabras más frecuentes</b> (sin repetir el coro)</p><div class="palabras">${masFrecuentes(limpia, 14).map(([w, k]) => `<span>${esc(w)} · ${k}</span>`).join("")}</div>`);
+    bloqueContexto(r, letra);
     bloquePalabra(r, palabraSinIA, palabraSinIA ? "La palabra sale del campo temático dominante de la letra. Cámbiala por la que mejor nombre la canción: la página busca su origen y su definición en el Wikcionario. Con IA, la ficha elige la palabra leyendo la canción." : "Escribe la palabra que mejor nombre de qué habla la canción: la página busca su origen y su definición en el Wikcionario.");
     recorridoEstrofas(r, letra, cancion);
   }
@@ -1792,8 +1963,10 @@ function analizarGrupos(cont, canciones, claveGrupo, nombreGrupo) {
   grupos.forEach((g, i) => g2.insertAdjacentHTML("beforeend", `<div class="tarjeta"><h4>${esc(g)}</h4><div class="palabras">${dist[i].map(w => `<span>${esc(w)}</span>`).join("")}</div></div>`));
 
   const campos = Object.keys(CAMPOS[IDIOMA]), perf = textos.map(perfilCampos);
-  const b3 = bloque(cont, "Campos temáticos", "Apariciones por cada 1 000 palabras de un diccionario hecho a mano. Compáralo con los temas automáticos de abajo.");
+  const b3 = bloque(cont, "Campos temáticos", "Apariciones por cada 1 000 palabras de un diccionario hecho a mano. Las palabras de amor en versos con negación o pérdida («ya no me quieres») cuentan como desamor. Compáralo con los temas automáticos de abajo.");
   b3.insertAdjacentHTML("beforeend", tablaCalor(grupos, campos, perf.map(p => campos.map(c => p[c]))));
+  const tonosG = textos.map(tonosCampos);
+  b3.insertAdjacentHTML("beforeend", `<p class="nota" style="margin-top:10px"><b>Cómo aparece cada tema</b>: % de sus menciones que están negadas o perdidas («sin libertad», «ya no hay fiesta»). Un número alto cambia el sentido del tema.</p>` + tablaCalor(grupos, campos, tonosG.map(t => campos.map(c => t[c].total ? +(100 * t[c].negado / t[c].total).toFixed(0) : 0)), "%"));
   if (claveGrupo === "etiqueta") grafico(lienzo(b3), {type: "line", data: {labels: grupos, datasets: campos.map((c, j) => ({label: c, data: perf.map(p => p[c]), borderColor: PALETA()[j], backgroundColor: PALETA()[j], tension: .2}))}});
   else {
     const campoMax = campos.reduce((a, c) => (Math.max(...perf.map(p => p[c])) - Math.min(...perf.map(p => p[c]))) > (Math.max(...perf.map(p => p[a])) - Math.min(...perf.map(p => p[a]))) ? c : a);
@@ -2386,13 +2559,13 @@ async function contrastarWikipedia(consulta) {
   WIKI_CACHE.set(consulta, r); return r;
 }
 function bloqueFuentes({estado, como, verif, extra = "", consulta, enlaceIngles, etiqueta}) {
-  return `<section class="fuentes-ficha">
-    <div class="fuentes-cab"><h4>Fuentes y verificación</h4><span class="estado ${estado === "ok" ? "ok" : "pend"}">${etiqueta || (estado === "ok" ? "✓ Datos clave contrastados" : "Por verificar")}</span></div>
+  return `<details class="fuentes-ficha">
+    <summary class="fuentes-cab"><h4>Fuentes y verificación</h4><span class="estado ${estado === "ok" ? "ok" : "pend"}">${etiqueta || (estado === "ok" ? "✓ Datos clave contrastados" : "Por verificar")}</span></summary>
     <p class="como">${como}</p>
     ${verif ? `<p class="como"><b>Contrastado con fuentes web:</b> ${esc(verif.nota)}</p><ul class="lista-fuentes">${verif.links.map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join("")}</ul>` : ""}
     ${extra}
     ${consulta ? `<div class="fila"><button type="button" class="sec peq contrastar-wiki" data-q="${esc(consulta)}">Contrastar con Wikipedia</button>${enlaceIngles ? `<a class="enlace-en" target="_blank" rel="noopener" href="https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(enlaceIngles)}">o buscar en Wikipedia en inglés ↗</a>` : ""}</div><div class="wiki-res" aria-live="polite"></div>` : ""}
-  </section>`;
+  </details>`;
 }
 function activarFuentes(cont) {
   $$(".contrastar-wiki", cont).forEach(b => b.onclick = async () => {
@@ -2430,7 +2603,7 @@ function fuentesRitmo(r) {
   const conFuente = vids || r.nombre === "Landó" || TOUSSAINT.has(r.nombre);
   return bloqueFuentes({estado: conFuente ? "ok" : "pend", etiqueta: conFuente ? "✓ Patrón con fuente" : "Patrón sin fuente",
     como: `<b>Patrón de golpes:</b> ${patron}<br><b>Texto y tempo:</b> redactados por Claude (IA) a partir de ${vids ? "los videos y de " : ""}conocimiento general.`,
-    extra: `${TOUSSAINT.has(r.nombre) ? `<p class="como"><b>Referencia:</b> ${REF_TOUSSAINT}</p>` : ""}${g ? `<p class="como">El origen y la historia del género están en su ficha de <b>B4 Géneros</b>, con sus propias fuentes.</p>` : ""}`});
+    extra: `${TOUSSAINT.has(r.nombre) ? `<p class="como"><b>Referencia:</b> ${REF_TOUSSAINT}</p>` : ""}${g ? `<p class="como">El origen y la historia del género están en su ficha de <b>B2 Géneros</b>, con sus propias fuentes.</p>` : ""}`});
 }
 
 const RITMOS = [
@@ -2766,7 +2939,7 @@ function pintarListaGeneros() {
   const l = $("#lista-generos"), vis = generosVisibles(); let grupo = "", h = "";
   vis.forEach(g => {
     if (g.region !== grupo) { grupo = g.region; h += `<div class="grupo-ritmos">${esc(grupo)}</div>`; }
-    h += `<button type="button" data-id="${g.id}" aria-pressed="${g.id === GN.id}" style="--c:${REGIONES_GN[g.region]}"><span class="punto"></span>${esc(g.nombre)}<span class="anio">${g.anio < 1850 ? "antes de 1850" : g.anio}</span></button>`;
+    h += `<button type="button" data-id="${g.id}" aria-pressed="${g.id === GN.id}" style="--c:${REGIONES_GN[g.region]}"><span class="punto"></span>${esc(g.nombre.replace(/\s*\(.*\)/, ""))}</button>`;
   });
   l.innerHTML = h || `<p class="ayuda">Ningún género coincide con «${esc(GN.q)}».</p>`;
   $$("button[data-id]", l).forEach(b => b.onclick = () => elegirGenero(b.dataset.id));
@@ -2799,27 +2972,36 @@ function lineaDeTiempo() {
   });
   return `<div class="linea-tiempo"><h3>Línea de tiempo · cuándo toma su forma conocida</h3><div class="desplazable">${s}${etiqueta}</svg></div></div>`;
 }
-function pintarGeneros() {
-  const g = genero(GN.id), c = REGIONES_GN[g.region], cont = $("#r-generos");
+function fichaGenero(g) {
   const ritmos = RITMOS.map((r, i) => [r, i]).filter(([r]) => r.gen === g.id);
   const hijos = GENEROS.filter(o => o.de.includes(g.id));
   const chipGenero = v => genero(v) ? `<li><button type="button" class="ir-genero" data-id="${v}" style="--c:${REGIONES_GN[genero(v).region]}">${esc(genero(v).nombre)}</button></li>` : `<li>${esc(v)}</li>`;
   const yt = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
-  cont.innerHTML = `${vistaGeneros()}
-  <article class="ficha-genero" style="--c:${c}">
+  const primera = primeraFrase(g.resumen), resto = g.resumen.slice(primera.length).trim();
+  return `<article class="ficha-genero compacta" style="--c:${REGIONES_GN[g.region]}">
     <div class="gn-cabeza"><span class="gn-region">${esc(g.region)} · ${esc(g.lugar)}</span><span>${esc(g.epoca)}</span></div>
     <h3>${esc(g.nombre)}</h3>
-    <p class="gn-resumen">${esc(g.resumen)}</p>
-    <div class="gn-columnas">
-      <section><h4>El sonido que lo distingue</h4><p>${esc(g.sonido)}</p><h4 style="margin-top:12px">Instrumentos</h4><ul class="chips">${g.instrumentos.map(i => { const ins = instrumentoDe(i, g.id); return ins ? `<li><button type="button" class="ir-instrumento" data-in="${ins.id}" title="Ver la ficha del instrumento">${esc(i)}</button></li>` : `<li>${esc(i)}</li>`; }).join("")}</ul></section>
-      <section><h4>De dónde vienen sus raíces</h4><ul class="raices">${g.raices.map(([t, x]) => `<li><span class="tipo">${esc(t)}</span><span>${esc(x)}</span></li>`).join("")}</ul></section>
+    <p class="gn-resumen">${esc(primera)}</p>
+    <div class="datos-clave">
+      <div><h4>Lo empezaron</h4><p>${g.padres.map(([n]) => esc(n)).join(" · ")}</p></div>
+      <div><h4>Suena con</h4><ul class="chips">${g.instrumentos.slice(0, 4).map(i => { const ins = instrumentoDe(i, g.id); return ins ? `<li><button type="button" class="ir-instrumento" data-in="${ins.id}" title="Ver la ficha del instrumento">${esc(i)}</button></li>` : `<li>${esc(i)}</li>`; }).join("")}</ul></div>
     </div>
-    <div class="gn-bloque"><h4>Padres y madres del género</h4><ul class="padres">${g.padres.map(([n, p]) => `<li><b>${esc(n)}</b><span>${esc(p)}</span></li>`).join("")}</ul></div>
-    <div><h4>Figuras principales</h4><ul class="chips">${g.figuras.map(f => `<li><a href="${yt(sinParentesis(f) + " " + g.nombre.replace(/\s*\(.*\)/, ""))}" target="_blank" rel="noopener" title="Escuchar en YouTube">${esc(f)}</a></li>`).join("")}</ul></div>
-    ${g.de.length || hijos.length ? `<div class="gn-familia">${g.de.length ? `<div><h4>Viene de</h4><ul class="chips">${g.de.map(chipGenero).join("")}</ul></div>` : ""}${hijos.length ? `<div><h4>Dio origen a</h4><ul class="chips">${hijos.map(o => chipGenero(o.id)).join("")}</ul></div>` : ""}</div>` : ""}
-    <div class="fila">${ritmos.map(([r, i]) => `<button type="button" class="ver-ritmo" data-i="${i}">◎ Ver su ritmo: ${esc(r.nombre)}</button>`).join("")}<a class="boton sec" style="text-decoration:none" target="_blank" rel="noopener" href="${yt(g.nombre.replace(/\s*\(.*\)/, "") + " música")}">Escuchar en YouTube</a><a class="boton sec" style="text-decoration:none" target="_blank" rel="noopener" href="https://es.wikipedia.org/w/index.php?search=${encodeURIComponent(g.nombre.replace(/\s*\(.*\)/, "").split(" y ")[0] + " música")}">Leer en Wikipedia</a></div>
+    <div class="fila">${ritmos.slice(0, 1).map(([r, i]) => `<button type="button" class="ver-ritmo" data-i="${i}">◎ Escuchar su ritmo</button>`).join("")}<button type="button" class="sec ver-mapa">Ver sus viajes en el mapa</button><a class="enlace-suave" target="_blank" rel="noopener" href="${yt(g.nombre.replace(/\s*\(.*\)/, "") + " música")}">Escuchar en YouTube ↗</a></div>
+    <div class="plegables">
+      <details><summary>Su historia y su sonido</summary>${resto ? `<p>${esc(resto)}</p>` : ""}<p><b>Cómo suena:</b> ${esc(g.sonido)}</p>${g.instrumentos.length > 4 ? `<p><b>Todos sus instrumentos:</b> ${g.instrumentos.map(esc).join(", ")}.</p>` : ""}</details>
+      <details><summary>De dónde vienen sus raíces</summary><ul class="raices">${g.raices.map(([t, x]) => `<li><span class="tipo">${esc(t)}</span><span>${esc(x)}</span></li>`).join("")}</ul></details>
+      <details><summary>Quién lo creó y quién lo hizo grande</summary><ul class="padres">${g.padres.map(([n, p]) => `<li><b>${esc(n)}</b><span>${esc(p)}</span></li>`).join("")}</ul><p style="margin-top:10px"><b>Figuras principales:</b></p><ul class="chips">${g.figuras.map(f => `<li><a href="${yt(sinParentesis(f) + " " + g.nombre.replace(/\s*\(.*\)/, ""))}" target="_blank" rel="noopener" title="Escuchar en YouTube">${esc(f)}</a></li>`).join("")}</ul></details>
+      ${g.de.length || hijos.length ? `<details><summary>Su familia: de dónde viene y qué generó</summary><div class="gn-familia">${g.de.length ? `<div><h4>Viene de</h4><ul class="chips">${g.de.map(chipGenero).join("")}</ul></div>` : ""}${hijos.length ? `<div><h4>Dio origen a</h4><ul class="chips">${hijos.map(o => chipGenero(o.id)).join("")}</ul></div>` : ""}</div></details>` : ""}
+    </div>
     ${fuentesGenero(g)}
   </article>`;
+}
+function pintarGeneros() {
+  const g = genero(GN.id), cont = $("#r-generos");
+  if (!GN.vista) GN.vista = "ficha";
+  if (GN.vista === "mapa" && !$('[data-panel="generos"]').hidden) cargarTierra();
+  const tabs = `<div class="vistas-gn" role="tablist" aria-label="Vista"><button type="button" data-v="ficha" aria-pressed="${GN.vista === "ficha"}">Ficha</button><button type="button" data-v="mapa" aria-pressed="${GN.vista === "mapa"}">Mapa de viajes</button><button type="button" data-v="tiempo" aria-pressed="${GN.vista === "tiempo"}">Línea de tiempo</button></div>`;
+  cont.innerHTML = tabs + (GN.vista === "mapa" ? mapaDeViajes() : GN.vista === "tiempo" ? lineaDeTiempo() + fichaGenero(g) : fichaGenero(g));
   const dz = $(".linea-tiempo .desplazable", cont), ps = $(".linea-tiempo .pt.sel", cont);
   if (GN.vista === "tiempo" && dz && ps && dz.scrollWidth > dz.clientWidth) { const svg = $("svg", dz), k = svg.clientWidth / 760; dz.scrollLeft = Math.max(0, +ps.getAttribute("cx") * k - dz.clientWidth / 2); }
   $$(".pt", cont).forEach(p => { p.onclick = () => elegirGenero(p.dataset.id); p.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); elegirGenero(p.dataset.id); } }; });
@@ -2827,14 +3009,15 @@ function pintarGeneros() {
   $$(".ir-instrumento", cont).forEach(b => b.onclick = () => irAInstrumento(b.dataset.in));
   activarFuentes(cont);
   $$(".vistas-gn button", cont).forEach(b => b.onclick = () => { GN.vista = b.dataset.v; pintarGeneros(); });
-  $$(".zoom-mapa", cont).forEach(b => b.onclick = () => { GN.zoom = b.dataset.z; pintarGeneros(); });
+  $$(".ver-mapa", cont).forEach(b => b.onclick = () => { GN.vista = "mapa"; GN.modo = "foco"; GN.foco = GN.id; pintarGeneros(); });
+  $$(".abrir-ficha", cont).forEach(b => b.onclick = () => { GN.vista = "ficha"; pintarGeneros(); });
   if (GN.vista === "mapa") eventosMapa(cont);
   $$(".ver-ritmo", cont).forEach(b => b.onclick = () => { $('nav.modos button[data-modo="ritmos"]').click(); elegirRitmo(+b.dataset.i); $("#r-ritmos").scrollIntoView({behavior: "smooth", block: "start"}); });
 }
 function elegirGenero(id) {
   if (!genero(id)) return;
-  GN.id = id; GN.foco = id; GN.ruta = null; GN.tour = null; pintarListaGeneros(); pintarGeneros();
-  const ficha = $("#r-generos .ficha-genero");
+  GN.id = id; GN.foco = id; GN.ruta = null; GN.tour = null; GN.zoom = null; pintarListaGeneros(); pintarGeneros();
+  const ficha = $("#r-generos .ficha-genero, #r-generos .mapa-viajes");
   if (ficha && ficha.getBoundingClientRect().top < 0) ficha.scrollIntoView({behavior: "smooth", block: "start"});
 }
 document.addEventListener("keydown", e => { if (!GN.tour || GN.vista !== "mapa" || $('[data-panel="generos"]').hidden || /input|textarea|select/i.test(e.target.tagName)) return; if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); GN.tour.paso += e.key === "ArrowRight" ? 1 : -1; pintarGeneros(); } });
@@ -3096,17 +3279,15 @@ function mapaDeViajes() {
     const fuerte = k === foco || (tour && conectados.has(k));
     if (conectados.has(k) || (imp && z > 2.5) || (!imp && z > 4)) etiquetas += `<text class="etq${fuerte ? " fuerte" : ""}${conectados.has(k) ? "" : " suave"}" x="${x + (izq ? -1 : 1) * (r + 3 / z)}" y="${y + 4 / z + dyE}" text-anchor="${izq ? "end" : "start"}" style="font-size:${(fuerte ? 12.5 : 10.5) / z}px;stroke-width:${3 / z}px">${esc(nombreNodo(k))}</text>`;
   });
-  const zooms = Object.keys(ZOOM_MAPA).map(n => `<button type="button" class="zoom-mapa" data-z="${n}" aria-pressed="${(GN.zoom || "Planeta") === n}">${n}</button>`).join("");
   const leyenda = Object.entries(TIPOS_RUTA).map(([k, t]) => `<button type="button" class="tipo-ruta" data-t="${k}" aria-pressed="${GN.tipos.has(k)}" style="--c:${t.c}" title="${esc(t.d)}"><i></i>${t.n}</button>`).join("");
-  const recorridos = RECORRIDOS.map(t => `<button type="button" class="recorrido" data-t="${t.id}" aria-pressed="${GN.tour?.id === t.id}">${t.n}</button>`).join("");
   const controles = tour ? `<div class="barra-recorrido">
       <div><span class="tipo-rec">Recorrido guiado</span><b>${esc(tour.n)}</b><p>${esc(tour.d)}</p></div>
       <div class="fila"><button type="button" class="sec peq rec-ant" ${GN.tour.paso ? "" : "disabled"}>◀ Anterior</button><span class="paso-rec">${GN.tour.paso + 1} / ${rutasTour.length}</span><button type="button" class="peq rec-sig" ${GN.tour.paso < rutasTour.length - 1 ? "" : "disabled"}>Siguiente ▶</button><button type="button" class="sec peq rec-salir">Salir</button></div>
     </div>` : `<div class="controles-mapa">
-      <div class="modo-mapa" role="group" aria-label="Qué rutas ver"><button type="button" data-m="foco" aria-pressed="${GN.modo === "foco"}">Rutas de ${esc(nombreNodo(GN.foco))}</button><button type="button" data-m="todas" aria-pressed="${GN.modo === "todas"}">Todas las rutas</button></div>
-      <div class="zooms">${zooms}</div>
-    </div>
-    <div class="recorridos"><span>Recorridos guiados:</span>${recorridos}</div>`;
+      <div class="modo-mapa" role="group" aria-label="Qué rutas ver"><button type="button" data-m="foco" aria-pressed="${GN.modo === "foco"}">Rutas de ${esc(nombreNodo(GN.foco))}</button><button type="button" data-m="todas" aria-pressed="${GN.modo === "todas"}">Todas</button></div>
+      <label class="sel-mapa">Acercar a <select class="zoom-sel">${Object.keys(ZOOM_MAPA).map(n => `<option${(GN.zoom || "Planeta") === n ? " selected" : ""}>${n}</option>`).join("")}</select></label>
+      <label class="sel-mapa">Recorrido guiado <select class="rec-sel"><option value="">Elige uno…</option>${RECORRIDOS.map(t => `<option value="${t.id}">${esc(t.n)}</option>`).join("")}</select></label>
+    </div>`;
   return `<div class="linea-tiempo mapa-viajes${tour ? " en-recorrido" : ""}">
     <div class="barra-sup"><span><b>SURCOS</b> · LADO B · MAPA DE VIAJES</span><button type="button" class="pantalla-completa" title="Ver el mapa en pantalla completa">⛶ Pantalla completa</button></div>
     <p class="subtitulo-mapa">De dónde viene y a dónde fue cada género</p>
@@ -3145,7 +3326,7 @@ function panelHistorias() {
   const item = ([r, i], llega) => `<li><button type="button" class="abrir-ruta" data-r="${i}" style="--c:${TIPOS_RUTA[r[2]].c}"><i></i><span class="txt">${llega ? `desde <b>${esc(nombreNodo(r[0]))}</b> · ${esc(lugarNodo(r[0]))}` : `hacia <b>${esc(nombreNodo(r[1]))}</b> · ${esc(lugarNodo(r[1]))}`}</span><span class="t">${TIPOS_RUTA[r[2]].n}</span></button></li>`;
   const llegan = mias.filter(([r]) => r[1] === GN.foco), salen = mias.filter(([r]) => r[0] === GN.foco);
   return `<div class="historia-ruta lista">
-    <h4>Rutas de ${esc(nombreNodo(GN.foco))}</h4>
+    <h4>Rutas de ${esc(nombreNodo(GN.foco))}</h4>${genero(GN.foco) ? `<button type="button" class="sec peq abrir-ficha" style="margin:4px 0 8px">Abrir la ficha de ${esc(nombreNodo(GN.foco))}</button>` : ""}
     ${llegan.length ? `<p class="lugares">De dónde llegó</p><ul>${llegan.map(x => item(x, true)).join("")}</ul>` : ""}
     ${salen.length ? `<p class="lugares">A dónde viajó</p><ul>${salen.map(x => item(x, false)).join("")}</ul>` : ""}
   </div>`;
@@ -3160,6 +3341,8 @@ function eventosMapa(cont) {
   if (pc) { if (!document.fullscreenEnabled) pc.hidden = true; pc.onclick = () => { const m = $(".mapa-viajes", cont); document.fullscreenElement ? document.exitFullscreen() : m.requestFullscreen?.(); }; }
   const dz = $(".mapa-viajes .desplazable", cont), blanco = $(".mapa-viajes .ruta.elegida .linea", cont) || $(".mapa-viajes .pt.sel", cont);
   if (dz && blanco && dz.scrollWidth > dz.clientWidth) { const rb = blanco.getBoundingClientRect(), rd = dz.getBoundingClientRect(); dz.scrollLeft += (rb.left + rb.width / 2) - (rd.left + rd.width / 2); }
+  const zs = $(".zoom-sel", cont); if (zs) zs.onchange = () => { GN.zoom = zs.value; pintarGeneros(); };
+  const rs = $(".rec-sel", cont); if (rs) rs.onchange = () => { if (!rs.value) return; GN.tour = {id: rs.value, paso: 0}; pintarGeneros(); $(".mapa-viajes", cont)?.scrollIntoView({behavior: "smooth", block: "start"}); };
   $$(".modo-mapa button", cont).forEach(b => b.onclick = () => { GN.modo = b.dataset.m; GN.ruta = null; pintarGeneros(); });
   $$(".recorrido", cont).forEach(b => b.onclick = () => { GN.tour = {id: b.dataset.t, paso: 0}; pintarGeneros(); $(".mapa-viajes", cont)?.scrollIntoView({behavior: "smooth", block: "start"}); });
   const mover = d => { if (!GN.tour) return; GN.tour.paso += d; pintarGeneros(); };
@@ -3167,12 +3350,6 @@ function eventosMapa(cont) {
   if (ant) ant.onclick = () => mover(-1); if (sig) sig.onclick = () => mover(1);
   if (sal) sal.onclick = () => { GN.tour = null; GN.ruta = null; pintarGeneros(); };
   $$(".tipo-ruta", cont).forEach(b => b.onclick = () => { const t = b.dataset.t; GN.tipos.has(t) ? GN.tipos.delete(t) : GN.tipos.add(t); if (!GN.tipos.size) GN.tipos.add(t); pintarGeneros(); });
-}
-function vistaGeneros() {
-  if (!GN.vista) GN.vista = "mapa";
-  if (GN.vista === "mapa" && !$('[data-panel="generos"]').hidden) cargarTierra();
-  const tabs = `<div class="vistas-gn" role="group" aria-label="Vista"><button type="button" data-v="mapa" aria-pressed="${GN.vista === "mapa"}">Mapa de viajes</button><button type="button" data-v="tiempo" aria-pressed="${GN.vista === "tiempo"}">Línea de tiempo</button></div>`;
-  return tabs + (GN.vista === "mapa" ? mapaDeViajes() : lineaDeTiempo());
 }
 
 /* =========================================================== géneros detectados en MusicBrainz */
@@ -3230,7 +3407,7 @@ function bloqueGenerosDetectados(cont, etiquetas, de) {
   const b = bloque(cont, "Su género en Surcos", hallados.length ? `Según las etiquetas de MusicBrainz ${de}. Abre la ficha del género para ver de dónde viene, o su ritmo para escucharlo.` : "");
   if (!hallados.length) {
     const nombres = [...new Set(etiquetas.sort((a, b) => b.cuenta - a.cuenta).map(e => e.nombre))].slice(0, 8);
-    b.insertAdjacentHTML("beforeend", `<p class="nota">${nombres.length ? `MusicBrainz lo etiqueta como <i>${esc(nombres.join(", "))}</i>, y Surcos todavía no tiene ficha para esos géneros.` : "MusicBrainz no tiene etiquetas de género para esta búsqueda."} Puedes explorar todos los géneros en la pestaña <b>B4 Géneros</b>.</p>`);
+    b.insertAdjacentHTML("beforeend", `<p class="nota">${nombres.length ? `MusicBrainz lo etiqueta como <i>${esc(nombres.join(", "))}</i>, y Surcos todavía no tiene ficha para esos géneros.` : "MusicBrainz no tiene etiquetas de género para esta búsqueda."} Puedes explorar todos los géneros en la pestaña <b>B2 Géneros</b>.</p>`);
     return;
   }
   const html = hallados.slice(0, 4).map(h => {
@@ -3412,19 +3589,21 @@ function pintarListaInstrumentos() {
   l.innerHTML = h || `<p class="ayuda">Ningún instrumento coincide con «${esc(IN.q)}».</p>`;
   $$("button[data-id]", l).forEach(b => b.onclick = () => elegirInstrumento(b.dataset.id));
 }
+function primeraFrase(t) { const m = String(t).match(/^.+?[.!?](\s|$)/); return (m ? m[0] : t).trim(); }
 function pintarInstrumento() {
   const i = instrumento(IN.id), c = COLOR_FAMILIA[i.familia], cont = $("#r-instrumentos");
   const yt = "https://www.youtube.com/results?search_query=" + encodeURIComponent(sinParentesis(i.nombre) + " instrumento sonido");
-  cont.innerHTML = `<article class="ficha-genero ficha-instrumento" style="--c:${c}">
-    <div class="gn-cabeza"><span class="gn-region">${esc(i.familia)} · ${esc(i.lugar)}</span><span>${esc(i.epoca)}</span></div>
+  const resto = i.historia.slice(primeraFrase(i.historia).length).trim();
+  cont.innerHTML = `<article class="ficha-genero ficha-instrumento compacta" style="--c:${c}">
+    <div class="gn-cabeza"><span class="gn-region" title="${esc(FAMILIAS[i.familia])}">${esc(i.familia)}</span><span>${esc(i.lugar)} · ${esc(i.epoca)}</span></div>
     <h3>${esc(i.nombre)}</h3>
-    <p class="gn-resumen">${esc(i.historia)}</p>
-    <div class="gn-columnas">
-      <section><h4>Cómo se toca</h4><p>${esc(i.toca)}</p></section>
-      <section><h4>Cómo suena</h4><p>${esc(i.suena)}</p><div class="fila" style="margin-top:10px"><button type="button" class="in-escuchar">▶ Escuchar una muestra</button><a class="boton sec" style="text-decoration:none" target="_blank" rel="noopener" href="${yt}">Escucharlo de verdad en YouTube</a></div><p class="ayuda" style="margin-top:6px">La muestra la sintetiza el navegador: es una aproximación para reconocer el papel del instrumento, no su timbre real.</p></section>
+    <p class="gn-resumen">${esc(primeraFrase(i.historia))}</p>
+    <div class="fila"><button type="button" class="in-escuchar">▶ Escuchar una muestra</button><a class="enlace-suave" target="_blank" rel="noopener" href="${yt}">o escucharlo de verdad en YouTube ↗</a></div>
+    <div><h4>Suena en</h4><ul class="chips">${i.generos.filter(genero).map(g => `<li><button type="button" class="ir-genero" data-id="${g}" style="--c:${REGIONES_GN[genero(g).region]}">${esc(genero(g).nombre)}</button></li>`).join("")}</ul></div>
+    <div class="plegables">
+      ${resto ? `<details><summary>Su historia</summary><p>${esc(resto)}</p></details>` : ""}
+      <details><summary>Cómo se toca y cómo suena</summary><p><b>Se toca:</b> ${esc(i.toca)}</p><p><b>Suena:</b> ${esc(i.suena)}</p><p class="ayuda">La muestra de la página la sintetiza el navegador: sirve para reconocer el papel del instrumento, no su timbre real.</p></details>
     </div>
-    <div class="gn-bloque"><h4>Familia: ${esc(i.familia.toLowerCase())}s</h4><p>${esc(FAMILIAS[i.familia])} Es la clasificación de Hornbostel y Sachs (1914), la que usan los museos de instrumentos de todo el mundo.</p></div>
-    <div><h4>Aparece en estos géneros</h4><ul class="chips">${i.generos.filter(genero).map(g => `<li><button type="button" class="ir-genero" data-id="${g}" style="--c:${REGIONES_GN[genero(g).region]}">${esc(genero(g).nombre)}</button></li>`).join("")}</ul></div>
     ${fuentesInstrumento(i)}
   </article>`;
   $(".in-escuchar", cont).onclick = e => { const b = e.currentTarget, s = demoInstrumento(i); b.disabled = true; b.textContent = "♪ Sonando…"; setTimeout(() => { b.disabled = false; b.textContent = "▶ Escuchar una muestra"; }, s * 1000 + 300); };
@@ -3502,6 +3681,119 @@ $("#f-cancion").onsubmit = e => { e.preventDefault(); correr(e.target, modoCanci
 $("#f-album").onsubmit = e => { e.preventDefault(); correr(e.target, modoAlbum); };
 $("#f-parodia").onsubmit = e => { e.preventDefault(); correr(e.target, modoParodia); };
 $("#f-disco").onsubmit = e => { e.preventDefault(); correr(e.target, modoDiscografia); };
+/* =========================================================== décadas: las letras de un país en el tiempo */
+const PAISES_WD = {"Perú": "Q419", "Argentina": "Q414", "Bolivia": "Q750", "Chile": "Q298", "Colombia": "Q739", "Cuba": "Q241", "Ecuador": "Q736", "España": "Q29", "México": "Q96", "Puerto Rico": "Q1183", "República Dominicana": "Q786", "Uruguay": "Q77", "Venezuela": "Q717"};
+function consultaWikidata(q, desde, hasta) {
+  return `# Canciones y sencillos de un país (por país de origen de la obra o del intérprete)
+SELECT ?item ?itemLabel ?perfLabel (MIN(?fecha) AS ?f) WHERE {
+  VALUES ?tipo { wd:Q7366 wd:Q134556 }
+  ?item wdt:P31 ?tipo ; wdt:P577 ?fecha ; wdt:P175 ?perf .
+  { ?item wdt:P495 wd:${q} } UNION { ?perf wdt:P27 wd:${q} } UNION { ?perf wdt:P495 wd:${q} } UNION { ?perf wdt:P740 ?lugar . ?lugar wdt:P17 wd:${q} }
+  FILTER(YEAR(?fecha) >= ${desde} && YEAR(?fecha) <= ${hasta})
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}
+GROUP BY ?item ?itemLabel ?perfLabel
+LIMIT 6000`;
+}
+const hashTexto = s => { let x = 7; for (const c of String(s)) x = (x * 31 + c.codePointAt(0)) % 1000003; return x; };
+function muestraVariada(lista, n) {
+  const porArtista = new Map(); lista.slice().sort((a, b) => hashTexto(a.titulo) - hashTexto(b.titulo)).forEach(c => { const k = normalizar(c.artista); if (!porArtista.has(k)) porArtista.set(k, []); porArtista.get(k).push(c); });
+  const colas = [...porArtista.values()].sort((a, b) => hashTexto(a[0].artista) - hashTexto(b[0].artista)), out = [];
+  while (out.length < n && colas.some(c => c.length)) for (const c of colas) { if (c.length && out.length < n) out.push(c.shift()); }
+  return out;
+}
+const etiquetaDecada = a => `${Math.floor(a / 10) * 10}s`;
+async function modoDecadas() {
+  const r = $("#r-decadas"); r.innerHTML = "";
+  const pais = $("#d-pais").value, q = PAISES_WD[pais], desde = +$("#d-desde").value, hasta = +$("#d-hasta").value + 9, n = +$("#d-n").value;
+  if (hasta < desde) { aviso(r, "El año final debe ser mayor que el inicial.", true); return; }
+  const p = progreso(r); p.poner(`Buscando canciones de ${pais} en Wikidata…`, .03);
+  const consulta = consultaWikidata(q, desde, hasta);
+  let d = null; try { d = await pedirJSON("https://query.wikidata.org/sparql", {query: consulta, format: "json"}); } catch (e) { if (e.message === "cancelado") throw e; }
+  const vistas = new Set(), todas = [];
+  (d?.results?.bindings || []).forEach(b => {
+    const t = b.itemLabel?.value, a = b.perfLabel?.value, f = b.f?.value;
+    if (!t || !a || !f || /^Q\d+$/.test(t) || /^Q\d+$/.test(a)) return;
+    const anio = +f.slice(0, 4), k = normalizar(t) + "|" + normalizar(a);
+    if (!anio || anio < desde || anio > hasta || vistas.has(k)) return; vistas.add(k);
+    todas.push({titulo: t, artista: a, anio, fuente: "Wikidata", enlace: b.item.value});
+  });
+  const manual = $("#d-extra").value.split("\n").map(l => l.split(";").map(x => x.trim())).filter(x => x.length >= 3 && +x[0] >= 1900).map(([an, a, t]) => ({titulo: t, artista: a, anio: +an, fuente: "añadida a mano", enlace: ""}));
+  manual.forEach(m => { const k = normalizar(m.titulo) + "|" + normalizar(m.artista); if (!vistas.has(k)) { vistas.add(k); todas.push(m); } });
+  if (!d && !manual.length) { p.quitar(); aviso(r, "No se pudo consultar Wikidata (puede estar saturado o sin conexión). Prueba de nuevo en un minuto, o añade canciones a mano.", true); return; }
+  if (!todas.length) { p.quitar(); aviso(r, `Wikidata no tiene canciones de ${esc(pais)} con fecha entre ${desde} y ${hasta}. Añade canciones a mano para analizar ese periodo.`, true); return; }
+  const decadas = [...new Set(todas.map(c => etiquetaDecada(c.anio)))].sort();
+  const elegidas = decadas.flatMap(dec => { const de = todas.filter(c => etiquetaDecada(c.anio) === dec); return [...de.filter(c => c.fuente !== "Wikidata"), ...muestraVariada(de.filter(c => c.fuente === "Wikidata"), Math.max(0, n - de.filter(c => c.fuente !== "Wikidata").length))]; });
+  let hechas = 0; const cola = elegidas.slice();
+  const trabajador = async () => { while (cola.length) { const c = cola.shift(); try { c.letra = (await letraLrclib(c.titulo, c.artista))?.letra || ""; } catch (e) { if (e.message === "cancelado") throw e; c.letra = ""; } hechas++; p.poner(`Buscando letras: ${hechas} de ${elegidas.length} (${c.artista} – ${c.titulo})`, .08 + .87 * hechas / elegidas.length); } };
+  await Promise.all([trabajador(), trabajador(), trabajador()]);
+  p.quitar();
+  const con = elegidas.filter(c => c.letra);
+  const cuenta = {es: 0, en: 0}; con.forEach(c => { c.idioma = idiomaDe(c.letra); if (cuenta[c.idioma] != null) cuenta[c.idioma]++; });
+  IDIOMA = cuenta.en > cuenta.es ? "en" : "es";
+  const usables = con.filter(c => c.idioma === IDIOMA);
+  usables.forEach(c => { c.limpia = limpiarLetra(c.letra); c.etiqueta = etiquetaDecada(c.anio); });
+  const cobertura = decadas.map(dec => ({decada: dec, en_wikidata: todas.filter(c => etiquetaDecada(c.anio) === dec).length, analizadas: elegidas.filter(c => etiquetaDecada(c.anio) === dec).length, con_letra: usables.filter(c => c.etiqueta === dec).length}));
+  const decs = cobertura.filter(c => c.con_letra > 0).map(c => c.decada);
+  // Encabezado
+  r.insertAdjacentHTML("beforeend", `<div class="resumen-decadas"><div><b>${esc(pais)}</b><span>de los ${desde}s a los ${hasta - 9}s</span></div><div><b>${todas.length}</b><span>canciones con fecha en Wikidata${manual.length ? " y a mano" : ""}</span></div><div><b>${usables.length}</b><span>letras analizadas</span></div><div><b>${decs.length}</b><span>décadas con letras</span></div></div>`);
+  if (decs.length < 2) { aviso(r, `Solo hay letras para ${decs.length ? "una década" : "ninguna década"}: no alcanza para ver una evolución. Prueba un rango más amplio, más canciones por década o añade canciones a mano.`, true); return; }
+  const deDec = dec => usables.filter(c => c.etiqueta === dec), textos = decs.map(dec => deDec(dec).map(c => c.limpia).join("\n"));
+  // 1. Huella por década
+  const dist = distintivas(textos, 6);
+  const b1 = bloque(r, "Una huella por década", "Las palabras más propias de cada década: frecuentes en ella y raras en las demás.");
+  b1.insertAdjacentHTML("beforeend", `<div class="linea-decadas">${decs.map((dec, i) => { const cs = deDec(dec); return `<div class="tarjeta-decada"><span class="dec">${dec.replace("s", "")}<small>s</small></span><div class="palabras">${dist[i].map(w => `<span>${esc(w)}</span>`).join("")}</div><span class="meta">${cs.length} ${cs.length === 1 ? "canción" : "canciones"}${cs.length < 5 ? " · pocas, léelo con cuidado" : ""}</span><span class="ej">${cs.slice(0, 2).map(c => `«${esc(c.titulo)}»`).join(", ")}</span></div>`; }).join("")}</div>`);
+  // 2. Temas
+  const campos = Object.keys(CAMPOS[IDIOMA]), perf = textos.map(perfilCampos);
+  const b2 = bloque(r, "De qué hablan las canciones en cada década", "Cada línea es un tema. Cuenta las palabras de ese tema por cada 1 000 palabras de letra (diccionario hecho a mano). Las palabras de amor en versos que las niegan o hablan de pérdida cuentan como desamor.");
+  grafico(lienzo(b2), {type: "line", data: {labels: decs, datasets: campos.map((c, j) => ({label: c, data: perf.map(x => x[c]), borderColor: PALETA()[j], backgroundColor: PALETA()[j], tension: .25}))}, options: {scales: {y: {beginAtZero: true, title: {display: true, text: "por cada 1 000 palabras"}}}}});
+  // 3. Sigue una palabra
+  const b3 = bloque(r, "Sigue una palabra en el tiempo", "Escribe una palabra (o el inicio de una: «llor» encuentra llorar, lloro, lloré…) y mira cuánto aparece en cada década.");
+  const sugeridas = IDIOMA === "es" ? ["amor", "corazón", "noche", "dinero", "pueblo", "baby", "llor"] : ["love", "baby", "night", "money", "god"];
+  b3.insertAdjacentHTML("beforeend", `<div class="fila"><input class="d-palabra" placeholder="${sugeridas[0]}" style="max-width:220px"><button type="button" class="sec peq d-seguir">Seguir</button></div><div class="chips-sug">${sugeridas.map(s => `<button type="button" class="chip-sug">${esc(s)}</button>`).join("")}</div>`);
+  const lz = lienzo(b3), conteoNorm = textos.map(t => tokens(t).norm);
+  const seguir = pal => { const w = sinTildes(pal.trim().toLowerCase()); if (!w) return; $(".d-palabra", b3).value = pal;
+    grafico(lz, {type: "line", data: {labels: decs, datasets: [{label: `«${pal}» por cada 10 000 palabras`, data: conteoNorm.map(t => +(10000 * t.filter(x => x.startsWith(w)).length / Math.max(t.length, 1)).toFixed(1)), borderColor: css("--accent"), backgroundColor: css("--accent"), tension: .25, fill: false}]}, options: {scales: {y: {beginAtZero: true}}}}); };
+  $(".d-seguir", b3).onclick = () => seguir($(".d-palabra", b3).value);
+  $(".d-palabra", b3).onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); seguir(e.target.value); } };
+  $$(".chip-sug", b3).forEach(x => x.onclick = () => seguir(x.textContent));
+  seguir(sugeridas[0]);
+  // 4. Más análisis (plegado)
+  const det = document.createElement("details"); det.className = "mas-analisis"; det.innerHTML = `<summary>Más análisis: variedad del vocabulario, pronombres, temas automáticos y palabras en contexto</summary>`; r.append(det);
+  const res = analizarGrupos(det, usables, "etiqueta", "década");
+  kwicCaja(det, usables, "etiqueta");
+  // 5. IA
+  if (hayIA()) {
+    const bi = bloque(r, "Con IA: qué dicen los datos (y qué no)", "La IA recibe solo los números de arriba, no las letras.");
+    const btn = document.createElement("button"); btn.textContent = "Interpretar la evolución"; bi.append(btn);
+    btn.onclick = async () => {
+      btn.disabled = true; const pp = progreso(bi); pp.poner("La IA está leyendo los datos…", .4);
+      try {
+        const datos = JSON.stringify({pais, periodo: `${desde}-${hasta}`, agrupado_por: "década", decadas: decs, palabras_propias: Object.fromEntries(decs.map((g, i) => [g, dist[i]])), campos: Object.fromEntries(decs.map((g, i) => [g, perf[i]])), resumen: res?.resumen, pronombres: res ? Object.fromEntries(res.grupos.map((g, i) => [g, res.pron[i]])) : null, cobertura});
+        const dd = await ia(I_CORPUS, "DATOS:\n" + datos, F_CORPUS); pp.quitar();
+        const color = {"sólido": "ok", "tentativo": "warn", "dudoso": "bad"};
+        if (dd) bi.insertAdjacentHTML("beforeend", `<div class="tarjetas">${(dd.hallazgos || []).map(x => `<div class="tarjeta"><span class="chip ${color[x.solidez] || ""}">${esc(x.solidez)}</span><b>${esc(x.hallazgo)}</b><span class="meta">${esc(x.evidencia)}</span></div>`).join("")}</div><p><b>Lo que no se puede concluir.</b> ${esc(dd.que_no_se_puede_concluir)}</p>`);
+      } catch (e) { pp.quitar(); aviso(bi, esc(e.message), true); }
+      btn.disabled = false;
+    };
+  }
+  // 6. Canciones y fuentes
+  const b6 = bloque(r, "Las canciones y las fuentes");
+  b6.insertAdjacentHTML("beforeend", `<details><summary>Ver las ${elegidas.length} canciones buscadas (${usables.length} con letra analizada)</summary>${tablaHTML(elegidas.slice().sort((a, b) => a.anio - b.anio), [{titulo: "Año", clave: "anio", num: true}, {titulo: "Artista", clave: "artista"}, {titulo: "Canción", clave: "titulo", html: c => c.enlace ? `<a href="${c.enlace}" target="_blank" rel="noopener">${esc(c.titulo)}</a>` : esc(c.titulo)}, {titulo: "Letra", clave: "x", html: c => !c.letra ? "no está en LRCLIB" : usables.includes(c) ? "analizada" : "otro idioma"}])}</details>
+  <details><summary>Cobertura por década</summary>${tablaHTML(cobertura, [{titulo: "Década", clave: "decada"}, {titulo: "En Wikidata", clave: "en_wikidata", num: true}, {titulo: "Buscadas", clave: "analizadas", num: true}, {titulo: "Con letra", clave: "con_letra", num: true}])}</details>
+  <details class="fuentes-ficha" open><summary class="fuentes-cab"><h4>Fuentes y verificación</h4><span class="estado pend">Muestra, no censo</span></summary>
+    <p class="como"><b>Canciones:</b> <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (datos abiertos CC0): canciones y sencillos con fecha de publicación cuyo país de origen, o el de su intérprete, es ${esc(pais)}. <a href="https://query.wikidata.org/#${encodeURIComponent(consulta)}" target="_blank" rel="noopener">Ver la consulta exacta</a>. Cada título de la lista enlaza a su ficha.</p>
+    <p class="como"><b>Letras:</b> <a href="https://lrclib.net" target="_blank" rel="noopener">LRCLIB</a>. La página no guarda ni muestra las letras completas: solo cuenta palabras.</p>
+    <p class="como"><b>Límites:</b> no es una muestra representativa de toda la música de ${esc(pais)}. Depende de qué canciones registró la comunidad de Wikidata (suele haber más de las décadas recientes y de artistas famosos) y de qué letras tiene LRCLIB. Se eligieron hasta ${n} canciones por década, variando de artista. Las décadas con pocas canciones dan resultados inestables.</p>
+  </details>`);
+  const fd = document.createElement("div"); fd.className = "fila"; r.append(fd);
+  botonDescarga(fd, "Descargar la lista de canciones (CSV)", `canciones_${normalizar(pais).replace(/\s+/g, "_")}.csv`, () => aCSV(elegidas.map(c => ({anio: c.anio, decada: etiquetaDecada(c.anio), artista: c.artista, cancion: c.titulo, fuente: c.fuente, wikidata: c.enlace, letra_en_lrclib: c.letra ? "sí" : "no"}))), "text/csv");
+  botonDescarga(fd, "Descargar indicadores por década (CSV)", `decadas_${normalizar(pais).replace(/\s+/g, "_")}.csv`, () => aCSV(decs.map((g, i) => ({decada: g, canciones: deDec(g).length, palabras_propias: dist[i].join(" "), ...perf[i]}))), "text/csv");
+}
+(() => { const d = $("#d-desde"), h = $("#d-hasta"); for (let a = 1900; a <= 2020; a += 10) { d.insertAdjacentHTML("beforeend", `<option value="${a}"${a === 1960 ? " selected" : ""}>${a}</option>`); h.insertAdjacentHTML("beforeend", `<option value="${a}"${a === 2020 ? " selected" : ""}>${a}s</option>`); } $("#d-pais").innerHTML = Object.keys(PAISES_WD).map(p => `<option${p === "Perú" ? " selected" : ""}>${p}</option>`).join(""); })();
+$("#f-decadas").onsubmit = e => { e.preventDefault(); correr(e.target, modoDecadas); };
+
+$$(".ayuda-burbuja").forEach(b => b.onclick = e => { e.preventDefault(); const c = document.getElementById(b.getAttribute("aria-controls")), abrir = c.hidden; c.hidden = !abrir; b.setAttribute("aria-expanded", abrir); });
 $("#f-corpus").onsubmit = e => { e.preventDefault(); correr(e.target, modoCorpus); };
 pintarEstadoIA();
 </script>
